@@ -8,4 +8,4 @@ HOW TO USE:
 Execute the Launcher.lua file inside of Cheat Engine's Lua Table or Lua Engine and select the folder that has all of the subfolders of the actual script.
 Or even simpler, you can just place the Launcher.lua file inside of Cheat Engine's root Autorun folder to automatically start the launcher.
 
-<img width="851" height="671" alt="image" src="https://github.com/user-attachments/assets/8292fffc-a398-4bbf-a10d-f271e6b4b103" />
+<img width="510" height="510" alt="image" src="https://github.com/user-attachments/assets/64edccf5-ec1c-4bf7-98e5-bece0e08e162" />
